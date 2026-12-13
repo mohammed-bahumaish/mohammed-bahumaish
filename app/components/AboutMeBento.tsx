@@ -11,7 +11,8 @@ export function AboutMeBento() {
           <h2 className="mb-4 text-base font-medium">About me</h2>
           <p className="mb-2 text-balance pr-1 text-text-secondary md:pr-4">
             {timeOfDayGreeting} <br />
-            I&apos;m Mohammed, an experienced software engineer.
+            I&apos;m Mohammed, an ML engineer building speech models and voice
+            AI.
           </p>
         </div>
         <div className="relative">

@@ -5,59 +5,75 @@ import Script from "next/script";
 const resumeData: ResumeData = {
   experiences: [
     {
-      company: "Buildpilot.ai",
-      period: "Jan 2024 - Present",
-      location: "Linz, Upper Austria, Austria · Remote",
+      company: "Sawtak Arabi | صوتك عربي",
+      period: "Nov 2026 - Present",
       positions: [
         {
-          title: "Product Engineer",
+          title: "Founder",
           description: [
-            "Led a team of developers, assigning tasks based on strengths to boost productivity and hit project deadlines.",
-            "Oversaw weekly releases, managed urgent bug fixes, and wrote reports for stakeholders.",
-            "Worked with product managers and designers to launch new features and keep code quality high.",
+            "Built Sawtak Arabi, an Arabic text-to-speech model that speaks each dialect the way locals do.",
+            "Worked across the model development lifecycle, from dataset preparation and training to inference optimization and deployment.",
+            "Built the infrastructure and APIs that make the model accessible to developers, applications, and real-time AI voice agents.",
           ],
         },
       ],
     },
     {
-      company: "SentiVue.com",
+      company: "Buildway",
+      period: "Nov 2023 - Dec 2026 · 3 yrs 2 mos",
+      location: "Linz, Upper Austria, Austria · Remote",
+      positions: [
+        {
+          title: "Product Engineer (AI Products) · Full-time",
+          description: [
+            "Led a team of developers working on several AI-powered products, including platforms for education, recruitment, social media management, and 3D game creation.",
+            "Worked closely with the team on technical decisions, system architecture, and how AI features were implemented across these products.",
+            "Planned and assigned work based on developers' strengths, helping the team stay focused and deliver consistently.",
+            "Managed weekly releases, handled critical production issues, and kept stakeholders updated on progress, new features, and fixes.",
+          ],
+        },
+      ],
+    },
+    {
+      company: "SentiVue",
       period: "Jun 2025 - Dec 2025 · 7 mos",
       location: "Lisbon, Portugal · Remote",
       positions: [
         {
           title: "Senior Software Engineer · Part-time",
           description: [
-            "Developed a real-time speech translation app and AI-powered voice support agents for multilingual communication and automated customer assistance.",
-            "Optimized real-time audio processing pipelines to minimize latency.",
-            "Deployed and managed AI/ML models in production environments.",
+            "Worked on real-time speech AI products, including a speech translation application and AI-powered voice agents for multilingual customer support.",
+            "Developed speech processing pipelines for real-time translation and voice interactions.",
+            "Integrated and deployed AI/ML models for speech processing and voice automation.",
+            "Worked on reducing audio processing and inference latency to make conversations feel more natural and responsive.",
+            "Developed backend services using Python and FastAPI to support real-time AI applications.",
           ],
         },
       ],
     },
     {
-      company: "ClickApps",
-      period: "Jan 2023 - Dec 2023",
+      company: "ClickApps Inc.",
+      period: "Jan 2023 - Nov 2023 · 11 mos",
       location: "Riyadh, Saudi Arabia · Remote",
       positions: [
         {
-          title: "Front-End Developer",
+          title: "Frontend Developer · Full-time",
           description: [
-            "Developed responsive, high-performance web applications using React, Next.js, and TypeScript.",
-            "Worked closely with backend and DevOps teams to boost app performance and streamline deployments.",
-            "Built reusable component libraries and improved design system consistency.",
+            "Developed user-friendly web applications using React.js, Next.js, and TypeScript, improving user experience.",
+            "Collaborated with cross-functional teams to integrate back-end functionalities, enhancing application efficiency.",
           ],
         },
       ],
     },
     {
       company: "Prisma Editor",
-      period: "Jan 2023 - Present",
+      period: "Jan 2023 - Dec 2024",
       positions: [
         {
           title: "Open Source Maintainer",
           description: [
             "Developed and maintained Prisma Editor, an open-source tool for real-time Prisma schema visualization and editing, with AI-powered code generation.",
-            "Grew the project to 900+ GitHub stars and earned recognition in top developer communities.",
+            "Grew the project to 1k+ GitHub stars and earned recognition in top developer communities.",
             "Engaged with users, incorporated feedback, and ensured high code quality.",
             "Featured in Awesome tRPC Collection, T3 Collection and Awesome Prisma.",
           ],
@@ -115,6 +131,12 @@ const resumeData: ResumeData = {
       "Secure and scalable backend services",
     ],
     ai: [
+      "Speech Models",
+      "Text-to-Speech Synthesis",
+      "Voice AI",
+      "Machine Learning",
+      "Python",
+      "FastAPI",
       "OpenAI API",
       "Vector databases",
       "RAG applications",
@@ -190,22 +212,22 @@ const resumeData: ResumeData = {
   ],
   // Arabic translations for SEO
   arabic: {
-    title: "محمد باحميش - السيرة الذاتية لمهندس البرمجيات",
+    title: "محمد باحميش - مهندس تعلم آلي | الذكاء الاصطناعي الصوتي",
     summary:
-      "مهندس برمجيات ذو خبرة تزيد عن 4 سنوات في بناء تطبيقات الويب باستخدام React وNext.js وTypeScript وNode.js. مطور Prisma Editor بأكثر من 900 نجمة على GitHub.",
+      "مهندس تعلم آلي متخصص في بناء النماذج الصوتية والذكاء الاصطناعي الصوتي. مؤسس صوتك عربي (Sawtak Arabi)، نموذج تحويل النص إلى كلام باللهجات العربية.",
     location: "القاهرة، مصر",
     skills: {
       frontend:
         "React، Next.js، TypeScript، JavaScript، Tailwind CSS، تصميمات متجاوبة، واجهة مستخدم",
       backend:
-        "Node.js، Express، واجهات برمجة التطبيقات، GraphQL، tRPC، قواعد البيانات",
-      ai: "واجهة برمجة تطبيقات OpenAI، تطبيقات الذكاء الاصطناعي، قواعد بيانات متجهية",
+        "Python، FastAPI، Node.js، Express، واجهات برمجة التطبيقات، GraphQL، tRPC، قواعد البيانات",
+      ai: "النماذج الصوتية، تحويل النص إلى كلام، الذكاء الاصطناعي الصوتي، التعلم الآلي",
       devops: "Docker، Kubernetes، AWS، Google Cloud، Vercel، CI/CD",
       leadership:
-        "العمل الجماعي، التخطيط التقني، مناقشات هندسة البرمجيات، التوجيه والإرشاد",
+        "إدارة المنتجات، قيادة الفرق، التخطيط التقني، مناقشات هندسة البرمجيات",
     },
     positions: {
-      engineer: "مهندس برمجيات",
+      engineer: "مهندس منتجات (منتجات الذكاء الاصطناعي)",
       frontend: "مطور واجهة أمامية",
       opensource: "مطور مفتوح المصدر",
       freelance: "مطور برمجيات مستقل",
@@ -220,11 +242,11 @@ export function Resume() {
     <div>
       {/* Hidden SEO content for search engines - English */}
       <div className="sr-only">
-        <h1>Mohammed Bahumaish - Software Engineer Resume</h1>
+        <h1>Mohammed Bahumaish - ML Engineer | Voice AI</h1>
         <p>
-          Software engineer with 4+ years of experience building web
-          applications using React, Next.js, TypeScript, and Node.js. Creator of
-          Prisma Editor with 900+ GitHub stars.
+          ML Engineer specializing in Voice AI and speech models. Founder of
+          Sawtak Arabi, an Arabic text-to-speech model that speaks each dialect
+          the way locals do.
         </p>
         <section>
           <h2>Contact Information</h2>
@@ -286,15 +308,17 @@ export function Resume() {
         </section>
         <section>
           <h2>الخبرات</h2>
-          <h3>Buildpilot.ai | {resumeData.arabic?.positions?.engineer}</h3>
-          <p>Jan 2024 - Present</p>
-          <h3>SentiVue.com | مهندس برمجيات أول · دوام جزئي</h3>
+          <h3>Sawtak Arabi | صوتك عربي | المؤسس</h3>
+          <p>Nov 2026 - Present</p>
+          <h3>Buildway | {resumeData.arabic?.positions?.engineer}</h3>
+          <p>Nov 2023 - Dec 2026 · 3 yrs 2 mos</p>
+          <h3>SentiVue | مهندس برمجيات أول · دوام جزئي</h3>
           <p>Jun 2025 - Dec 2025 · 7 mos</p>
           <p>لشبونة، البرتغال · عن بُعد</p>
-          <h3>ClickApps | {resumeData.arabic?.positions?.frontend}</h3>
-          <p>Jan 2023 - Dec 2023</p>
+          <h3>ClickApps Inc. | {resumeData.arabic?.positions?.frontend}</h3>
+          <p>Jan 2023 - Nov 2023 · 11 mos</p>
           <h3>Prisma Editor | {resumeData.arabic?.positions?.opensource}</h3>
-          <p>Jan 2023 - Present</p>
+          <p>Jan 2023 - Dec 2024</p>
           <h3>{resumeData.arabic?.positions?.freelance}</h3>
           <p>Jan 2021 - Dec 2022</p>
         </section>
@@ -307,7 +331,7 @@ export function Resume() {
           "@type": "Person",
           name: "Mohammed Bahumaish",
           url: "https://bahumaish.com",
-          jobTitle: "Software Engineer",
+          jobTitle: "ML Engineer | Voice AI",
           address: {
             "@type": "PostalAddress",
             addressLocality: "Cairo",
@@ -322,8 +346,8 @@ export function Resume() {
           worksFor: [
             {
               "@type": "Organization",
-              name: "Buildpilot.ai",
-              startDate: "2024-01",
+              name: "Sawtak Arabi",
+              startDate: "2026-11",
             },
           ],
           alumniOf: {
@@ -332,14 +356,15 @@ export function Resume() {
             location: "Bangalore, India",
           },
           knowsAbout: [
+            "Speech Models",
+            "Text-to-Speech Synthesis",
+            "Voice AI",
+            "Machine Learning",
+            "Python",
+            "FastAPI",
             "React",
             "Next.js",
             "TypeScript",
-            "Node.js",
-            "Web Development",
-            "Frontend Development",
-            "Backend Development",
-            "AI Integration",
             "Open Source",
           ],
           // Multiple language support in structured data
@@ -351,12 +376,12 @@ export function Resume() {
             {
               "@language": "en",
               "@value":
-                "Software engineer with 4+ years of experience building web applications using React, Next.js, TypeScript, and Node.js. Creator of Prisma Editor with 900+ GitHub stars.",
+                "ML Engineer | Voice AI. I enjoy building speech models, including Sawtak Arabi.",
             },
             {
               "@language": "ar",
               "@value":
-                "مهندس برمجيات ذو خبرة تزيد عن 4 سنوات في بناء تطبيقات الويب باستخدام React وNext.js وTypeScript وNode.js. مطور Prisma Editor بأكثر من 900 نجمة على GitHub.",
+                "مهندس تعلم آلي متخصص في الذكاء الاصطناعي الصوتي وبناء النماذج الصوتية، مؤسس صوتك عربي (Sawtak Arabi).",
             },
           ],
         })}

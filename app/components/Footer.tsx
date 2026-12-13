@@ -11,8 +11,8 @@ export function Footer(): JSX.Element {
               <div>
                 <div className="flex-grow space-y-6">
                   <p className="w-60 leading-5 text-gray-500">
-                    I’m Mohammed — a software engineer building the
-                    future of Arabic voice AI.
+                    I’m Mohammed — an ML engineer building speech models and
+                    Arabic voice AI.
                   </p>
                 </div>
                 <p className="mt-6 text-gray-500">

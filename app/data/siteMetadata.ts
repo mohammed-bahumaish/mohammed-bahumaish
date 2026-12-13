@@ -3,7 +3,7 @@ export const siteMetadata = {
   author: "Mohammed Bahumaish",
   headerTitle: "Mohammed's Portfolio",
   description:
-    "I'm Mohammed - a software engineer with 4+ years of experience building web applications for fast-growing startups and SaaS companies.",
+    "I'm Mohammed — an ML Engineer | Voice AI. I enjoy building speech models, including Sawtak Arabi.",
   siteUrl: "https://bahumaish.com",
   siteRepo: "https://github.com/mohammed-bahumaish/mohammed-bahumaish",
   email: "mailto:mohammed.bahumaish@gmail.com",

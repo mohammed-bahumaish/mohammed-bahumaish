@@ -37,7 +37,7 @@ export default async function Home() {
                 delay={PARAGRAPH_DELAY}
                 className="mx-auto mt-3 max-w-2xl text-center text-xl font-normal leading-relaxed text-text-secondary md:mt-4 md:text-2xl"
               >
-                Welcome to my corner of the internet!
+                ML Engineer | Voice AI
               </AnimatedText>
             </GridWrapper>
             <GridWrapper>
@@ -47,8 +47,7 @@ export default async function Home() {
                   delay={PARAGRAPH_DELAY}
                   className="mx-auto max-w-xl text-balance leading-8 text-text-secondary"
                 >
-                  I’m a software engineer building Arabic voice AI and products
-                  that solve real-world problems.
+                  I enjoy building speech models.
                 </AnimatedText>
               </div>
             </GridWrapper>
@@ -65,7 +64,7 @@ export default async function Home() {
             </GridWrapper>
             <GridWrapper>
               <h2 className="mx-auto max-w-lg text-balance text-center text-3xl font-medium leading-10 tracking-tight text-text-primary md:text-4xl">
-                Passionate about building exceptional web experiences
+                Building speech models and real-time voice AI
               </h2>
             </GridWrapper>
           </div>
@@ -127,9 +126,16 @@ export default async function Home() {
           <GridWrapper className="space-y-12">
             {[
               {
+                title: "Sawtak Arabi",
+                description:
+                  "An Arabic text-to-speech model that speaks each dialect the way locals do — built from dataset preparation and training to inference optimization, APIs, and real-time AI voice agent infrastructure.",
+                image: "/projects/sawtakarabi.png",
+                url: "https://sawtakarabi.ai/",
+              },
+              {
                 title: "Prisma Editor",
                 description:
-                  "An open-source tool for real-time Prisma schema visualization and editing with AI-powered code generation. The project has grown to over 900 GitHub stars and has been recognized in top developer communities.",
+                  "An open-source tool for real-time Prisma schema visualization and editing with AI-powered code generation. The project has grown to 1k+ GitHub stars and has been recognized in top developer communities.",
                 image: "/projects/prisma-editor.png",
                 url: "https://github.com/mohammed-bahumaish/prisma-editor",
               },
